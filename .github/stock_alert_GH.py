@@ -27,7 +27,7 @@ price = data["Close"].iloc[-1]
 
 if price > Target:
     msg = EmailMessage()
-    msg.set_content(f"{Ticker} is above {Target}: {price}")
+    msg.set_content(f"{Ticker} is above {Target:.2f}: {price:.2f}")
     msg["Subject"] = Ticker + " Stock Alert"
     msg["From"] = Email 
     msg["To"] = Email 
