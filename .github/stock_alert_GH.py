@@ -59,7 +59,7 @@ if 18<= datetime.now().day <= 22:
     msg["To"] = Email
     msg["From"] = Email
     msg["Subject"] = "Monthly Agent Test - Stock Alert"
-    msg.set_content("Monthly confirmation: GitHub Actions SMTP is working.")
+    msg.set_content("Monthly confirmation: GitHub Actions and SMTP are working.")
 
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(Email, APP_PASSWORD)
