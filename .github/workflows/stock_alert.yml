@@ -3,7 +3,8 @@ name: Stock Alert
 on:
   schedule:
   # RUNS EVERY WORKDAY AT 2pm EST
-    - cron: "0 19 * * 1-5"
+    # - cron: "0 19 * * 1-5"
+    - cron: "19 19 * * 1-5"
   workflow_dispatch:
 
 jobs:
