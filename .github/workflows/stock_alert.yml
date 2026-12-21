@@ -25,4 +25,19 @@ jobs:
           GMAIL_APP_SMTP_PASSWORD: ${{ secrets.GMAIL_APP_SMTP_PASSWORD }}
           TICKER1_VALUE: ${{ secrets.TICKER1_VALUE }}
           TICKER1_TARGET: ${{ secrets.TICKER1_TARGET }}
+          TICKER2_VALUE: ${{ secrets.TICKER2_VALUE }}
+          TICKER2_TARGET: ${{ secrets.TICKER2_TARGET }}
+          TICKER3_VALUE: ${{ secrets.TICKER3_VALUE }}
+          TICKER3_TARGET: ${{ secrets.TICKER3_TARGET }}
+          TICKER4_VALUE: ${{ secrets.TICKER4_VALUE }}
+          TICKER4_TARGET: ${{ secrets.TICKER4_TARGET }}
+          TICKER5_VALUE: ${{ secrets.TICKER5_VALUE }}
+          TICKER5_TARGET: ${{ secrets.TICKER5_TARGET }}
+          TICKER6_VALUE: ${{ secrets.TICKER6_VALUE }}
+          TICKER6_TARGET: ${{ secrets.TICKER6_TARGET }}
+          TICKER7_VALUE: ${{ secrets.TICKER7_VALUE }}
+          TICKER7_TARGET: ${{ secrets.TICKER7_TARGET }}
+          TICKER8_VALUE: ${{ secrets.TICKER8_VALUE }}
+          TICKER8_TARGET: ${{ secrets.TICKER8_TARGET }}
+          
         run: python .github/stock_alert_GH.py
