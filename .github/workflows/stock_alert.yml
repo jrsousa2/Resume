@@ -2,7 +2,7 @@ name: Stock Alert
 
 on:
   schedule:
-  # RUNS EVERY WORKDAY 
+  # RUNS EVERY WORKDAY - comment
   # CRON: minute hour day-of-month month day-of-week
   # UTC = EST + 5.
     # 2 PM EST
