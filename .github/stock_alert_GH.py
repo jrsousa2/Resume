@@ -54,7 +54,7 @@ for i in range(1,nbr+1):
         print("Price is not above target:",Target,"\n")
 
 # RUNS A SMTP CHECK AND SENDS REMINDER IN THE FIRST WEEK OF THE MONTH
-if datetime.now().day in [1, 15, 29]:
+if datetime.now().day in [1, 14, 29]:
     msg = EmailMessage()
     msg["To"] = Email
     msg["From"] = Email
